@@ -1,0 +1,1678 @@
+{
+  "source": "reference-local synthetic fixture",
+  "repeats": 5,
+  "charts": [
+    {
+      "id": "local",
+      "title": "Локальний хеш-ланцюг: розкид затримки",
+      "unit": "мс",
+      "groups": [
+        {
+          "label": "append",
+          "mean": 0.5305406000465155,
+          "sd": 0.7612577637870023,
+          "min": 0.0423830000218004,
+          "max": 1.8254619999788702,
+          "n": 5
+        }
+      ],
+      "hypothesis": "Локальний запис має малу затримку.",
+      "method": "5 незалежних повторів; середнє та стандартне відхилення.",
+      "criterion": "Оцінити розкид; це не підтвердження Ethereum."
+    },
+    {
+      "id": "size",
+      "title": "Розмір даних і час хешування",
+      "unit": "мс/запис",
+      "groups": [
+        {
+          "label": "64",
+          "mean": 0.005952120000030845,
+          "sd": 0.003550788051442981,
+          "min": 0.0031710799993015827,
+          "max": 0.01213579999981448,
+          "n": 5
+        },
+        {
+          "label": "256",
+          "mean": 0.007998184000141918,
+          "sd": 0.0056806968158761685,
+          "min": 0.0032280700001865626,
+          "max": 0.017263070000335574,
+          "n": 5
+        },
+        {
+          "label": "1024",
+          "mean": 0.0093530200002715,
+          "sd": 0.004429615373017286,
+          "min": 0.005369420000351966,
+          "max": 0.01512281000148505,
+          "n": 5
+        },
+        {
+          "label": "4096",
+          "mean": 0.0237213520007208,
+          "sd": 0.017303565699491916,
+          "min": 0.01377212000079453,
+          "max": 0.05428827000083402,
+          "n": 5
+        }
+      ],
+      "hypothesis": "Більший payload потребує більше часу.",
+      "method": "5 незалежних повторів; середнє та стандартне відхилення.",
+      "criterion": "Порівняти середні; не газ EVM."
+    },
+    {
+      "id": "records",
+      "title": "Кількість записів і час додавання",
+      "unit": "мс/запис",
+      "groups": [
+        {
+          "label": "0",
+          "mean": 0.0025341399991884827,
+          "sd": 6.087942617828153e-05,
+          "min": 0.002463640000205487,
+          "max": 0.0026026399992406368,
+          "n": 5
+        },
+        {
+          "label": "100",
+          "mean": 0.006564445999916643,
+          "sd": 0.008888038022270551,
+          "min": 0.002543560001067817,
+          "max": 0.02246363999787718,
+          "n": 5
+        },
+        {
+          "label": "1000",
+          "mean": 0.004391760000493378,
+          "sd": 0.0021160520900069587,
+          "min": 0.00263469000114128,
+          "max": 0.008070000000298023,
+          "n": 5
+        },
+        {
+          "label": "5000",
+          "mean": 0.005711685999762267,
+          "sd": 0.004542269914693186,
+          "min": 0.002496480001136661,
+          "max": 0.012638639998622239,
+          "n": 5
+        }
+      ],
+      "hypothesis": "Додавання не потребує обходу всього ланцюга.",
+      "method": "5 незалежних повторів; середнє та стандартне відхилення.",
+      "criterion": "Немає вираженого лінійного росту."
+    },
+    {
+      "id": "load-lat",
+      "title": "Навантаження: затримка задачі",
+      "unit": "мс",
+      "groups": [
+        {
+          "label": "10",
+          "mean": 0.023688870006008073,
+          "sd": 0.03230623087205415,
+          "min": 0.004794475017115473,
+          "max": 0.08043234998476692,
+          "n": 5
+        },
+        {
+          "label": "50",
+          "mean": 0.0076867489956785,
+          "sd": 0.0023532311215661286,
+          "min": 0.005071494997246191,
+          "max": 0.009691399998264388,
+          "n": 5
+        },
+        {
+          "label": "100",
+          "mean": 0.08428700900089461,
+          "sd": 0.16788737716106947,
+          "min": 0.005722495000227355,
+          "max": 0.3845822649996262,
+          "n": 5
+        },
+        {
+          "label": "150",
+          "mean": 0.010778063332273935,
+          "sd": 0.0038683200060575977,
+          "min": 0.005387698334331314,
+          "max": 0.015211526669639474,
+          "n": 5
+        }
+      ],
+      "hypothesis": "Паралельні задачі підвищують навантаження.",
+      "method": "5 незалежних повторів; середнє та стандартне відхилення.",
+      "criterion": "Визначити зміну середнього."
+    },
+    {
+      "id": "load-tps",
+      "title": "Навантаження: пропускна здатність",
+      "unit": "задач/с",
+      "groups": [
+        {
+          "label": "10",
+          "mean": 2704.579891307757,
+          "sd": 1001.2458548642516,
+          "min": 1867.9172372404703,
+          "max": 4347.497189281239,
+          "n": 5
+        },
+        {
+          "label": "50",
+          "mean": 3256.3667104467972,
+          "sd": 809.8626334776657,
+          "min": 2251.135886585136,
+          "max": 4309.868512800845,
+          "n": 5
+        },
+        {
+          "label": "100",
+          "mean": 2315.070797403333,
+          "sd": 1036.5277182241982,
+          "min": 970.8078940003819,
+          "max": 3714.4339467344375,
+          "n": 5
+        },
+        {
+          "label": "150",
+          "mean": 3419.304751392006,
+          "sd": 1469.4291422702952,
+          "min": 1967.601583817275,
+          "max": 5676.097309988274,
+          "n": 5
+        }
+      ],
+      "hypothesis": "Пропускна здатність має межу.",
+      "method": "5 незалежних повторів; середнє та стандартне відхилення.",
+      "criterion": "Виявити плато або спад."
+    },
+    {
+      "id": "stages",
+      "title": "Декомпозиція головного сценарію",
+      "unit": "мс",
+      "groups": [
+        {
+          "label": "Модель",
+          "mean": 0.10154200000688433,
+          "sd": 0.14083291316687946,
+          "min": 0.006610000040382147,
+          "max": 0.32176500000059605,
+          "n": 5
+        },
+        {
+          "label": "Хеш-ланцюг",
+          "mean": 0.5305406000465155,
+          "sd": 0.7612577637870023,
+          "min": 0.0423830000218004,
+          "max": 1.8254619999788702,
+          "n": 5
+        },
+        {
+          "label": "SQLite",
+          "mean": 0.1407815999351442,
+          "sd": 0.1237564783440477,
+          "min": 0.045636999886482954,
+          "max": 0.301153999986127,
+          "n": 5
+        },
+        {
+          "label": "Повний цикл",
+          "mean": 0.7728641999885439,
+          "sd": 1.014063031692774,
+          "min": 0.0946299999486655,
+          "max": 2.448380999965593,
+          "n": 5
+        }
+      ],
+      "hypothesis": "Окремі компоненти мають різну вартість часу.",
+      "method": "5 незалежних повторів; середнє та стандартне відхилення.",
+      "criterion": "Визначити найдовший етап."
+    },
+    {
+      "id": "model",
+      "title": "Порівняння моделей",
+      "unit": "% accuracy",
+      "groups": [
+        {
+          "label": "baseline",
+          "mean": 50.0,
+          "sd": 4.664761515876242,
+          "min": 44.4,
+          "max": 57.2,
+          "n": 5
+        },
+        {
+          "label": "centroid",
+          "mean": 91.6,
+          "sd": 2.190890230020663,
+          "min": 88.0,
+          "max": 93.6,
+          "n": 5
+        },
+        {
+          "label": "logistic",
+          "mean": 90.8,
+          "sd": 2.244994432064366,
+          "min": 88.4,
+          "max": 93.2,
+          "n": 5
+        }
+      ],
+      "hypothesis": "Модель перевершує базовий метод.",
+      "method": "5 незалежних повторів; середнє та стандартне відхилення.",
+      "criterion": "95% ДІ парної різниці не включає нуль."
+    },
+    {
+      "id": "noise",
+      "title": "Стійкість до шуму",
+      "unit": "% accuracy",
+      "groups": [
+        {
+          "label": "0",
+          "mean": 90.8,
+          "sd": 2.244994432064366,
+          "min": 88.4,
+          "max": 93.2,
+          "n": 5
+        },
+        {
+          "label": "0.1",
+          "mean": 85.28,
+          "sd": 1.2132600710482495,
+          "min": 83.6,
+          "max": 86.8,
+          "n": 5
+        },
+        {
+          "label": "0.2",
+          "mean": 78.32000000000001,
+          "sd": 2.086144769664845,
+          "min": 76.0,
+          "max": 81.6,
+          "n": 5
+        },
+        {
+          "label": "0.4",
+          "mean": 68.24,
+          "sd": 1.757270610919103,
+          "min": 66.0,
+          "max": 70.8,
+          "n": 5
+        }
+      ],
+      "hypothesis": "Шум знижує точність.",
+      "method": "5 незалежних повторів; середнє та стандартне відхилення.",
+      "criterion": "Оцінити падіння відносно чистих даних."
+    },
+    {
+      "id": "learn",
+      "title": "Крива навчання",
+      "unit": "% accuracy",
+      "groups": [
+        {
+          "label": "50",
+          "mean": 89.36,
+          "sd": 2.721764133792643,
+          "min": 86.8,
+          "max": 93.2,
+          "n": 5
+        },
+        {
+          "label": "100",
+          "mean": 91.2,
+          "sd": 1.7204650534085226,
+          "min": 88.4,
+          "max": 92.8,
+          "n": 5
+        },
+        {
+          "label": "250",
+          "mean": 89.28,
+          "sd": 1.987963782366266,
+          "min": 86.4,
+          "max": 90.8,
+          "n": 5
+        },
+        {
+          "label": "500",
+          "mean": 90.8,
+          "sd": 2.244994432064366,
+          "min": 88.4,
+          "max": 93.2,
+          "n": 5
+        }
+      ],
+      "hypothesis": "Більше навчальних даних покращує якість.",
+      "method": "5 незалежних повторів; середнє та стандартне відхилення.",
+      "criterion": "Порівняти 50–500 прикладів."
+    },
+    {
+      "id": "compare",
+      "title": "Локальний запис: ланцюг / SQLite",
+      "unit": "мс",
+      "groups": [
+        {
+          "label": "Хеш-ланцюг (RAM)",
+          "mean": 0.5305406000465155,
+          "sd": 0.7612577637870023,
+          "min": 0.0423830000218004,
+          "max": 1.8254619999788702,
+          "n": 5
+        },
+        {
+          "label": "SQLite (disk commit)",
+          "mean": 0.1407815999351442,
+          "sd": 0.1237564783440477,
+          "min": 0.045636999886482954,
+          "max": 0.301153999986127,
+          "n": 5
+        }
+      ],
+      "hypothesis": "Способи зберігання мають різні затримки.",
+      "method": "5 незалежних повторів; середнє та стандартне відхилення.",
+      "criterion": "Не прирівнювати RAM до durable DB або EVM."
+    },
+    {
+      "id": "delta",
+      "title": "Парна різниця точності від baseline",
+      "unit": "п.п.",
+      "groups": [
+        {
+          "label": "logistic − baseline",
+          "mean": 40.8,
+          "sd": 5.083306010855536,
+          "min": 32.39999999999999,
+          "max": 45.199999999999996,
+          "n": 5
+        }
+      ],
+      "hypothesis": "Логістична регресія має вищу точність.",
+      "method": "5 незалежних повторів; середнє та стандартне відхилення.",
+      "criterion": "95% t-ДІ за 5 повторами."
+    }
+  ],
+  "raw": [
+    {
+      "experiment": "local",
+      "group": "append",
+      "repeat": 1,
+      "value": 0.61003,
+      "unit": "мс"
+    },
+    {
+      "experiment": "local",
+      "group": "append",
+      "repeat": 2,
+      "value": 0.042383,
+      "unit": "мс"
+    },
+    {
+      "experiment": "local",
+      "group": "append",
+      "repeat": 3,
+      "value": 1.825462,
+      "unit": "мс"
+    },
+    {
+      "experiment": "local",
+      "group": "append",
+      "repeat": 4,
+      "value": 0.131535,
+      "unit": "мс"
+    },
+    {
+      "experiment": "local",
+      "group": "append",
+      "repeat": 5,
+      "value": 0.043293,
+      "unit": "мс"
+    },
+    {
+      "experiment": "size",
+      "group": "64",
+      "repeat": 1,
+      "value": 0.003171,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "size",
+      "group": "64",
+      "repeat": 2,
+      "value": 0.005056,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "size",
+      "group": "64",
+      "repeat": 3,
+      "value": 0.005206,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "size",
+      "group": "64",
+      "repeat": 4,
+      "value": 0.004191,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "size",
+      "group": "64",
+      "repeat": 5,
+      "value": 0.012136,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "size",
+      "group": "256",
+      "repeat": 1,
+      "value": 0.017263,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "size",
+      "group": "256",
+      "repeat": 2,
+      "value": 0.003228,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "size",
+      "group": "256",
+      "repeat": 3,
+      "value": 0.005647,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "size",
+      "group": "256",
+      "repeat": 4,
+      "value": 0.009443,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "size",
+      "group": "256",
+      "repeat": 5,
+      "value": 0.00441,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "size",
+      "group": "1024",
+      "repeat": 1,
+      "value": 0.01289,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "size",
+      "group": "1024",
+      "repeat": 2,
+      "value": 0.005541,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "size",
+      "group": "1024",
+      "repeat": 3,
+      "value": 0.015123,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "size",
+      "group": "1024",
+      "repeat": 4,
+      "value": 0.007842,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "size",
+      "group": "1024",
+      "repeat": 5,
+      "value": 0.005369,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "size",
+      "group": "4096",
+      "repeat": 1,
+      "value": 0.013772,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "size",
+      "group": "4096",
+      "repeat": 2,
+      "value": 0.014993,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "size",
+      "group": "4096",
+      "repeat": 3,
+      "value": 0.054288,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "size",
+      "group": "4096",
+      "repeat": 4,
+      "value": 0.020732,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "size",
+      "group": "4096",
+      "repeat": 5,
+      "value": 0.014822,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "records",
+      "group": "0",
+      "repeat": 1,
+      "value": 0.002476,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "records",
+      "group": "0",
+      "repeat": 2,
+      "value": 0.002464,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "records",
+      "group": "0",
+      "repeat": 3,
+      "value": 0.002561,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "records",
+      "group": "0",
+      "repeat": 4,
+      "value": 0.002603,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "records",
+      "group": "0",
+      "repeat": 5,
+      "value": 0.002567,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "records",
+      "group": "100",
+      "repeat": 1,
+      "value": 0.022464,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "records",
+      "group": "100",
+      "repeat": 2,
+      "value": 0.002544,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "records",
+      "group": "100",
+      "repeat": 3,
+      "value": 0.002589,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "records",
+      "group": "100",
+      "repeat": 4,
+      "value": 0.002562,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "records",
+      "group": "100",
+      "repeat": 5,
+      "value": 0.002664,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "records",
+      "group": "1000",
+      "repeat": 1,
+      "value": 0.00807,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "records",
+      "group": "1000",
+      "repeat": 2,
+      "value": 0.003577,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "records",
+      "group": "1000",
+      "repeat": 3,
+      "value": 0.003744,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "records",
+      "group": "1000",
+      "repeat": 4,
+      "value": 0.003933,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "records",
+      "group": "1000",
+      "repeat": 5,
+      "value": 0.002635,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "records",
+      "group": "5000",
+      "repeat": 1,
+      "value": 0.002563,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "records",
+      "group": "5000",
+      "repeat": 2,
+      "value": 0.002496,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "records",
+      "group": "5000",
+      "repeat": 3,
+      "value": 0.012639,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "records",
+      "group": "5000",
+      "repeat": 4,
+      "value": 0.008089,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "records",
+      "group": "5000",
+      "repeat": 5,
+      "value": 0.002771,
+      "unit": "мс/запис"
+    },
+    {
+      "experiment": "load-lat",
+      "group": "10",
+      "repeat": 1,
+      "value": 0.006322,
+      "unit": "мс"
+    },
+    {
+      "experiment": "load-lat",
+      "group": "10",
+      "repeat": 2,
+      "value": 0.006868,
+      "unit": "мс"
+    },
+    {
+      "experiment": "load-lat",
+      "group": "10",
+      "repeat": 3,
+      "value": 0.004794,
+      "unit": "мс"
+    },
+    {
+      "experiment": "load-lat",
+      "group": "10",
+      "repeat": 4,
+      "value": 0.020027,
+      "unit": "мс"
+    },
+    {
+      "experiment": "load-lat",
+      "group": "10",
+      "repeat": 5,
+      "value": 0.080432,
+      "unit": "мс"
+    },
+    {
+      "experiment": "load-lat",
+      "group": "50",
+      "repeat": 1,
+      "value": 0.005071,
+      "unit": "мс"
+    },
+    {
+      "experiment": "load-lat",
+      "group": "50",
+      "repeat": 2,
+      "value": 0.005207,
+      "unit": "мс"
+    },
+    {
+      "experiment": "load-lat",
+      "group": "50",
+      "repeat": 3,
+      "value": 0.009659,
+      "unit": "мс"
+    },
+    {
+      "experiment": "load-lat",
+      "group": "50",
+      "repeat": 4,
+      "value": 0.009691,
+      "unit": "мс"
+    },
+    {
+      "experiment": "load-lat",
+      "group": "50",
+      "repeat": 5,
+      "value": 0.008805,
+      "unit": "мс"
+    },
+    {
+      "experiment": "load-lat",
+      "group": "100",
+      "repeat": 1,
+      "value": 0.012505,
+      "unit": "мс"
+    },
+    {
+      "experiment": "load-lat",
+      "group": "100",
+      "repeat": 2,
+      "value": 0.005722,
+      "unit": "мс"
+    },
+    {
+      "experiment": "load-lat",
+      "group": "100",
+      "repeat": 3,
+      "value": 0.009099,
+      "unit": "мс"
+    },
+    {
+      "experiment": "load-lat",
+      "group": "100",
+      "repeat": 4,
+      "value": 0.009526,
+      "unit": "мс"
+    },
+    {
+      "experiment": "load-lat",
+      "group": "100",
+      "repeat": 5,
+      "value": 0.384582,
+      "unit": "мс"
+    },
+    {
+      "experiment": "load-lat",
+      "group": "150",
+      "repeat": 1,
+      "value": 0.015212,
+      "unit": "мс"
+    },
+    {
+      "experiment": "load-lat",
+      "group": "150",
+      "repeat": 2,
+      "value": 0.005388,
+      "unit": "мс"
+    },
+    {
+      "experiment": "load-lat",
+      "group": "150",
+      "repeat": 3,
+      "value": 0.01168,
+      "unit": "мс"
+    },
+    {
+      "experiment": "load-lat",
+      "group": "150",
+      "repeat": 4,
+      "value": 0.008533,
+      "unit": "мс"
+    },
+    {
+      "experiment": "load-lat",
+      "group": "150",
+      "repeat": 5,
+      "value": 0.013078,
+      "unit": "мс"
+    },
+    {
+      "experiment": "load-tps",
+      "group": "10",
+      "repeat": 1,
+      "value": 2946.100791,
+      "unit": "задач/с"
+    },
+    {
+      "experiment": "load-tps",
+      "group": "10",
+      "repeat": 2,
+      "value": 4347.497189,
+      "unit": "задач/с"
+    },
+    {
+      "experiment": "load-tps",
+      "group": "10",
+      "repeat": 3,
+      "value": 2222.776929,
+      "unit": "задач/с"
+    },
+    {
+      "experiment": "load-tps",
+      "group": "10",
+      "repeat": 4,
+      "value": 1867.917237,
+      "unit": "задач/с"
+    },
+    {
+      "experiment": "load-tps",
+      "group": "10",
+      "repeat": 5,
+      "value": 2138.60731,
+      "unit": "задач/с"
+    },
+    {
+      "experiment": "load-tps",
+      "group": "50",
+      "repeat": 1,
+      "value": 2251.135887,
+      "unit": "задач/с"
+    },
+    {
+      "experiment": "load-tps",
+      "group": "50",
+      "repeat": 2,
+      "value": 3344.925507,
+      "unit": "задач/с"
+    },
+    {
+      "experiment": "load-tps",
+      "group": "50",
+      "repeat": 3,
+      "value": 2695.026357,
+      "unit": "задач/с"
+    },
+    {
+      "experiment": "load-tps",
+      "group": "50",
+      "repeat": 4,
+      "value": 4309.868513,
+      "unit": "задач/с"
+    },
+    {
+      "experiment": "load-tps",
+      "group": "50",
+      "repeat": 5,
+      "value": 3680.877289,
+      "unit": "задач/с"
+    },
+    {
+      "experiment": "load-tps",
+      "group": "100",
+      "repeat": 1,
+      "value": 2873.431416,
+      "unit": "задач/с"
+    },
+    {
+      "experiment": "load-tps",
+      "group": "100",
+      "repeat": 2,
+      "value": 3714.433947,
+      "unit": "задач/с"
+    },
+    {
+      "experiment": "load-tps",
+      "group": "100",
+      "repeat": 3,
+      "value": 2135.551152,
+      "unit": "задач/с"
+    },
+    {
+      "experiment": "load-tps",
+      "group": "100",
+      "repeat": 4,
+      "value": 1881.129578,
+      "unit": "задач/с"
+    },
+    {
+      "experiment": "load-tps",
+      "group": "100",
+      "repeat": 5,
+      "value": 970.807894,
+      "unit": "задач/с"
+    },
+    {
+      "experiment": "load-tps",
+      "group": "150",
+      "repeat": 1,
+      "value": 2489.769692,
+      "unit": "задач/с"
+    },
+    {
+      "experiment": "load-tps",
+      "group": "150",
+      "repeat": 2,
+      "value": 4012.825284,
+      "unit": "задач/с"
+    },
+    {
+      "experiment": "load-tps",
+      "group": "150",
+      "repeat": 3,
+      "value": 1967.601584,
+      "unit": "задач/с"
+    },
+    {
+      "experiment": "load-tps",
+      "group": "150",
+      "repeat": 4,
+      "value": 5676.09731,
+      "unit": "задач/с"
+    },
+    {
+      "experiment": "load-tps",
+      "group": "150",
+      "repeat": 5,
+      "value": 2950.229887,
+      "unit": "задач/с"
+    },
+    {
+      "experiment": "stages",
+      "group": "Модель",
+      "repeat": 1,
+      "value": 0.164953,
+      "unit": "мс"
+    },
+    {
+      "experiment": "stages",
+      "group": "Модель",
+      "repeat": 2,
+      "value": 0.00661,
+      "unit": "мс"
+    },
+    {
+      "experiment": "stages",
+      "group": "Модель",
+      "repeat": 3,
+      "value": 0.321765,
+      "unit": "мс"
+    },
+    {
+      "experiment": "stages",
+      "group": "Модель",
+      "repeat": 4,
+      "value": 0.00687,
+      "unit": "мс"
+    },
+    {
+      "experiment": "stages",
+      "group": "Модель",
+      "repeat": 5,
+      "value": 0.007512,
+      "unit": "мс"
+    },
+    {
+      "experiment": "stages",
+      "group": "Хеш-ланцюг",
+      "repeat": 1,
+      "value": 0.61003,
+      "unit": "мс"
+    },
+    {
+      "experiment": "stages",
+      "group": "Хеш-ланцюг",
+      "repeat": 2,
+      "value": 0.042383,
+      "unit": "мс"
+    },
+    {
+      "experiment": "stages",
+      "group": "Хеш-ланцюг",
+      "repeat": 3,
+      "value": 1.825462,
+      "unit": "мс"
+    },
+    {
+      "experiment": "stages",
+      "group": "Хеш-ланцюг",
+      "repeat": 4,
+      "value": 0.131535,
+      "unit": "мс"
+    },
+    {
+      "experiment": "stages",
+      "group": "Хеш-ланцюг",
+      "repeat": 5,
+      "value": 0.043293,
+      "unit": "мс"
+    },
+    {
+      "experiment": "stages",
+      "group": "SQLite",
+      "repeat": 1,
+      "value": 0.247976,
+      "unit": "мс"
+    },
+    {
+      "experiment": "stages",
+      "group": "SQLite",
+      "repeat": 2,
+      "value": 0.045637,
+      "unit": "мс"
+    },
+    {
+      "experiment": "stages",
+      "group": "SQLite",
+      "repeat": 3,
+      "value": 0.301154,
+      "unit": "мс"
+    },
+    {
+      "experiment": "stages",
+      "group": "SQLite",
+      "repeat": 4,
+      "value": 0.062802,
+      "unit": "мс"
+    },
+    {
+      "experiment": "stages",
+      "group": "SQLite",
+      "repeat": 5,
+      "value": 0.046339,
+      "unit": "мс"
+    },
+    {
+      "experiment": "stages",
+      "group": "Повний цикл",
+      "repeat": 1,
+      "value": 1.022959,
+      "unit": "мс"
+    },
+    {
+      "experiment": "stages",
+      "group": "Повний цикл",
+      "repeat": 2,
+      "value": 0.09463,
+      "unit": "мс"
+    },
+    {
+      "experiment": "stages",
+      "group": "Повний цикл",
+      "repeat": 3,
+      "value": 2.448381,
+      "unit": "мс"
+    },
+    {
+      "experiment": "stages",
+      "group": "Повний цикл",
+      "repeat": 4,
+      "value": 0.201207,
+      "unit": "мс"
+    },
+    {
+      "experiment": "stages",
+      "group": "Повний цикл",
+      "repeat": 5,
+      "value": 0.097144,
+      "unit": "мс"
+    },
+    {
+      "experiment": "model",
+      "group": "baseline",
+      "repeat": 1,
+      "value": 44.4,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "model",
+      "group": "baseline",
+      "repeat": 2,
+      "value": 50.8,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "model",
+      "group": "baseline",
+      "repeat": 3,
+      "value": 48.4,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "model",
+      "group": "baseline",
+      "repeat": 4,
+      "value": 49.2,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "model",
+      "group": "baseline",
+      "repeat": 5,
+      "value": 57.2,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "model",
+      "group": "centroid",
+      "repeat": 1,
+      "value": 92.4,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "model",
+      "group": "centroid",
+      "repeat": 2,
+      "value": 93.6,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "model",
+      "group": "centroid",
+      "repeat": 3,
+      "value": 88.0,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "model",
+      "group": "centroid",
+      "repeat": 4,
+      "value": 92.8,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "model",
+      "group": "centroid",
+      "repeat": 5,
+      "value": 91.2,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "model",
+      "group": "logistic",
+      "repeat": 1,
+      "value": 89.6,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "model",
+      "group": "logistic",
+      "repeat": 2,
+      "value": 93.2,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "model",
+      "group": "logistic",
+      "repeat": 3,
+      "value": 88.4,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "model",
+      "group": "logistic",
+      "repeat": 4,
+      "value": 93.2,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "model",
+      "group": "logistic",
+      "repeat": 5,
+      "value": 89.6,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "noise",
+      "group": "0",
+      "repeat": 1,
+      "value": 89.6,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "noise",
+      "group": "0",
+      "repeat": 2,
+      "value": 93.2,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "noise",
+      "group": "0",
+      "repeat": 3,
+      "value": 88.4,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "noise",
+      "group": "0",
+      "repeat": 4,
+      "value": 93.2,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "noise",
+      "group": "0",
+      "repeat": 5,
+      "value": 89.6,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "noise",
+      "group": "0.1",
+      "repeat": 1,
+      "value": 84.8,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "noise",
+      "group": "0.1",
+      "repeat": 2,
+      "value": 86.0,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "noise",
+      "group": "0.1",
+      "repeat": 3,
+      "value": 86.8,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "noise",
+      "group": "0.1",
+      "repeat": 4,
+      "value": 85.2,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "noise",
+      "group": "0.1",
+      "repeat": 5,
+      "value": 83.6,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "noise",
+      "group": "0.2",
+      "repeat": 1,
+      "value": 78.4,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "noise",
+      "group": "0.2",
+      "repeat": 2,
+      "value": 78.4,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "noise",
+      "group": "0.2",
+      "repeat": 3,
+      "value": 81.6,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "noise",
+      "group": "0.2",
+      "repeat": 4,
+      "value": 76.0,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "noise",
+      "group": "0.2",
+      "repeat": 5,
+      "value": 77.2,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "noise",
+      "group": "0.4",
+      "repeat": 1,
+      "value": 66.0,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "noise",
+      "group": "0.4",
+      "repeat": 2,
+      "value": 67.6,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "noise",
+      "group": "0.4",
+      "repeat": 3,
+      "value": 68.8,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "noise",
+      "group": "0.4",
+      "repeat": 4,
+      "value": 70.8,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "noise",
+      "group": "0.4",
+      "repeat": 5,
+      "value": 68.0,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "learn",
+      "group": "50",
+      "repeat": 1,
+      "value": 86.8,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "learn",
+      "group": "50",
+      "repeat": 2,
+      "value": 87.6,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "learn",
+      "group": "50",
+      "repeat": 3,
+      "value": 88.0,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "learn",
+      "group": "50",
+      "repeat": 4,
+      "value": 93.2,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "learn",
+      "group": "50",
+      "repeat": 5,
+      "value": 91.2,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "learn",
+      "group": "100",
+      "repeat": 1,
+      "value": 92.0,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "learn",
+      "group": "100",
+      "repeat": 2,
+      "value": 90.8,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "learn",
+      "group": "100",
+      "repeat": 3,
+      "value": 88.4,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "learn",
+      "group": "100",
+      "repeat": 4,
+      "value": 92.0,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "learn",
+      "group": "100",
+      "repeat": 5,
+      "value": 92.8,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "learn",
+      "group": "250",
+      "repeat": 1,
+      "value": 90.8,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "learn",
+      "group": "250",
+      "repeat": 2,
+      "value": 88.0,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "learn",
+      "group": "250",
+      "repeat": 3,
+      "value": 86.4,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "learn",
+      "group": "250",
+      "repeat": 4,
+      "value": 90.4,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "learn",
+      "group": "250",
+      "repeat": 5,
+      "value": 90.8,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "learn",
+      "group": "500",
+      "repeat": 1,
+      "value": 89.6,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "learn",
+      "group": "500",
+      "repeat": 2,
+      "value": 93.2,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "learn",
+      "group": "500",
+      "repeat": 3,
+      "value": 88.4,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "learn",
+      "group": "500",
+      "repeat": 4,
+      "value": 93.2,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "learn",
+      "group": "500",
+      "repeat": 5,
+      "value": 89.6,
+      "unit": "% accuracy"
+    },
+    {
+      "experiment": "compare",
+      "group": "Хеш-ланцюг (RAM)",
+      "repeat": 1,
+      "value": 0.61003,
+      "unit": "мс"
+    },
+    {
+      "experiment": "compare",
+      "group": "Хеш-ланцюг (RAM)",
+      "repeat": 2,
+      "value": 0.042383,
+      "unit": "мс"
+    },
+    {
+      "experiment": "compare",
+      "group": "Хеш-ланцюг (RAM)",
+      "repeat": 3,
+      "value": 1.825462,
+      "unit": "мс"
+    },
+    {
+      "experiment": "compare",
+      "group": "Хеш-ланцюг (RAM)",
+      "repeat": 4,
+      "value": 0.131535,
+      "unit": "мс"
+    },
+    {
+      "experiment": "compare",
+      "group": "Хеш-ланцюг (RAM)",
+      "repeat": 5,
+      "value": 0.043293,
+      "unit": "мс"
+    },
+    {
+      "experiment": "compare",
+      "group": "SQLite (disk commit)",
+      "repeat": 1,
+      "value": 0.247976,
+      "unit": "мс"
+    },
+    {
+      "experiment": "compare",
+      "group": "SQLite (disk commit)",
+      "repeat": 2,
+      "value": 0.045637,
+      "unit": "мс"
+    },
+    {
+      "experiment": "compare",
+      "group": "SQLite (disk commit)",
+      "repeat": 3,
+      "value": 0.301154,
+      "unit": "мс"
+    },
+    {
+      "experiment": "compare",
+      "group": "SQLite (disk commit)",
+      "repeat": 4,
+      "value": 0.062802,
+      "unit": "мс"
+    },
+    {
+      "experiment": "compare",
+      "group": "SQLite (disk commit)",
+      "repeat": 5,
+      "value": 0.046339,
+      "unit": "мс"
+    },
+    {
+      "experiment": "delta",
+      "group": "logistic − baseline",
+      "repeat": 1,
+      "value": 45.2,
+      "unit": "п.п."
+    },
+    {
+      "experiment": "delta",
+      "group": "logistic − baseline",
+      "repeat": 2,
+      "value": 42.4,
+      "unit": "п.п."
+    },
+    {
+      "experiment": "delta",
+      "group": "logistic − baseline",
+      "repeat": 3,
+      "value": 40.0,
+      "unit": "п.п."
+    },
+    {
+      "experiment": "delta",
+      "group": "logistic − baseline",
+      "repeat": 4,
+      "value": 44.0,
+      "unit": "п.п."
+    },
+    {
+      "experiment": "delta",
+      "group": "logistic − baseline",
+      "repeat": 5,
+      "value": 32.4,
+      "unit": "п.п."
+    }
+  ],
+  "ci": {
+    "mean": 40.8,
+    "low": 34.48925380259988,
+    "high": 47.11074619740011
+  },
+  "limitations": [
+    "Синтетична вибірка, не дані реального DAO.",
+    "Хеш-ланцюг у RAM не є Ethereum, немає консенсусу.",
+    "SQLite використовує локальний диск; умови durability різні.",
+    "Навантаження вимірює задачі моделі та SHA-256, не HTTP або всю мережу.",
+    "5 повторів дають широкий інтервал, апаратне середовище впливає на час.",
+    "Sepolia, EVM і зовнішні публікації потребують фактичних даних."
+  ],
+  "security": [
+    {
+      "test": "Роль відсутня",
+      "pass": true,
+      "expected": "відмова"
+    },
+    {
+      "test": "Невірний підпис",
+      "pass": true,
+      "expected": "відмова"
+    },
+    {
+      "test": "Повторний nonce",
+      "pass": true,
+      "expected": "відмова"
+    },
+    {
+      "test": "Порушення цілісності файлу",
+      "pass": true,
+      "expected": "невідповідність хешу"
+    },
+    {
+      "test": "Некоректний вхід",
+      "pass": true,
+      "expected": "відхилення"
+    },
+    {
+      "test": "Імітація відмови: oracle",
+      "pass": true,
+      "expected": "черга збережена; статус pending"
+    },
+    {
+      "test": "Імітація відмови: storage",
+      "pass": true,
+      "expected": "черга збережена; статус pending"
+    },
+    {
+      "test": "Імітація відмови: transaction",
+      "pass": true,
+      "expected": "черга збережена; статус pending"
+    }
+  ]
+}

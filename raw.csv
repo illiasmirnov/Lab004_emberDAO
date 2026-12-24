@@ -1,0 +1,176 @@
+﻿experiment,group,repeat,value,unit
+local,append,1,0.61003,мс
+local,append,2,0.042383,мс
+local,append,3,1.825462,мс
+local,append,4,0.131535,мс
+local,append,5,0.043293,мс
+size,64,1,0.003171,мс/запис
+size,64,2,0.005056,мс/запис
+size,64,3,0.005206,мс/запис
+size,64,4,0.004191,мс/запис
+size,64,5,0.012136,мс/запис
+size,256,1,0.017263,мс/запис
+size,256,2,0.003228,мс/запис
+size,256,3,0.005647,мс/запис
+size,256,4,0.009443,мс/запис
+size,256,5,0.00441,мс/запис
+size,1024,1,0.01289,мс/запис
+size,1024,2,0.005541,мс/запис
+size,1024,3,0.015123,мс/запис
+size,1024,4,0.007842,мс/запис
+size,1024,5,0.005369,мс/запис
+size,4096,1,0.013772,мс/запис
+size,4096,2,0.014993,мс/запис
+size,4096,3,0.054288,мс/запис
+size,4096,4,0.020732,мс/запис
+size,4096,5,0.014822,мс/запис
+records,0,1,0.002476,мс/запис
+records,0,2,0.002464,мс/запис
+records,0,3,0.002561,мс/запис
+records,0,4,0.002603,мс/запис
+records,0,5,0.002567,мс/запис
+records,100,1,0.022464,мс/запис
+records,100,2,0.002544,мс/запис
+records,100,3,0.002589,мс/запис
+records,100,4,0.002562,мс/запис
+records,100,5,0.002664,мс/запис
+records,1000,1,0.00807,мс/запис
+records,1000,2,0.003577,мс/запис
+records,1000,3,0.003744,мс/запис
+records,1000,4,0.003933,мс/запис
+records,1000,5,0.002635,мс/запис
+records,5000,1,0.002563,мс/запис
+records,5000,2,0.002496,мс/запис
+records,5000,3,0.012639,мс/запис
+records,5000,4,0.008089,мс/запис
+records,5000,5,0.002771,мс/запис
+load-lat,10,1,0.006322,мс
+load-lat,10,2,0.006868,мс
+load-lat,10,3,0.004794,мс
+load-lat,10,4,0.020027,мс
+load-lat,10,5,0.080432,мс
+load-lat,50,1,0.005071,мс
+load-lat,50,2,0.005207,мс
+load-lat,50,3,0.009659,мс
+load-lat,50,4,0.009691,мс
+load-lat,50,5,0.008805,мс
+load-lat,100,1,0.012505,мс
+load-lat,100,2,0.005722,мс
+load-lat,100,3,0.009099,мс
+load-lat,100,4,0.009526,мс
+load-lat,100,5,0.384582,мс
+load-lat,150,1,0.015212,мс
+load-lat,150,2,0.005388,мс
+load-lat,150,3,0.01168,мс
+load-lat,150,4,0.008533,мс
+load-lat,150,5,0.013078,мс
+load-tps,10,1,2946.100791,задач/с
+load-tps,10,2,4347.497189,задач/с
+load-tps,10,3,2222.776929,задач/с
+load-tps,10,4,1867.917237,задач/с
+load-tps,10,5,2138.60731,задач/с
+load-tps,50,1,2251.135887,задач/с
+load-tps,50,2,3344.925507,задач/с
+load-tps,50,3,2695.026357,задач/с
+load-tps,50,4,4309.868513,задач/с
+load-tps,50,5,3680.877289,задач/с
+load-tps,100,1,2873.431416,задач/с
+load-tps,100,2,3714.433947,задач/с
+load-tps,100,3,2135.551152,задач/с
+load-tps,100,4,1881.129578,задач/с
+load-tps,100,5,970.807894,задач/с
+load-tps,150,1,2489.769692,задач/с
+load-tps,150,2,4012.825284,задач/с
+load-tps,150,3,1967.601584,задач/с
+load-tps,150,4,5676.09731,задач/с
+load-tps,150,5,2950.229887,задач/с
+stages,Модель,1,0.164953,мс
+stages,Модель,2,0.00661,мс
+stages,Модель,3,0.321765,мс
+stages,Модель,4,0.00687,мс
+stages,Модель,5,0.007512,мс
+stages,Хеш-ланцюг,1,0.61003,мс
+stages,Хеш-ланцюг,2,0.042383,мс
+stages,Хеш-ланцюг,3,1.825462,мс
+stages,Хеш-ланцюг,4,0.131535,мс
+stages,Хеш-ланцюг,5,0.043293,мс
+stages,SQLite,1,0.247976,мс
+stages,SQLite,2,0.045637,мс
+stages,SQLite,3,0.301154,мс
+stages,SQLite,4,0.062802,мс
+stages,SQLite,5,0.046339,мс
+stages,Повний цикл,1,1.022959,мс
+stages,Повний цикл,2,0.09463,мс
+stages,Повний цикл,3,2.448381,мс
+stages,Повний цикл,4,0.201207,мс
+stages,Повний цикл,5,0.097144,мс
+model,baseline,1,44.4,% accuracy
+model,baseline,2,50.8,% accuracy
+model,baseline,3,48.4,% accuracy
+model,baseline,4,49.2,% accuracy
+model,baseline,5,57.2,% accuracy
+model,centroid,1,92.4,% accuracy
+model,centroid,2,93.6,% accuracy
+model,centroid,3,88.0,% accuracy
+model,centroid,4,92.8,% accuracy
+model,centroid,5,91.2,% accuracy
+model,logistic,1,89.6,% accuracy
+model,logistic,2,93.2,% accuracy
+model,logistic,3,88.4,% accuracy
+model,logistic,4,93.2,% accuracy
+model,logistic,5,89.6,% accuracy
+noise,0,1,89.6,% accuracy
+noise,0,2,93.2,% accuracy
+noise,0,3,88.4,% accuracy
+noise,0,4,93.2,% accuracy
+noise,0,5,89.6,% accuracy
+noise,0.1,1,84.8,% accuracy
+noise,0.1,2,86.0,% accuracy
+noise,0.1,3,86.8,% accuracy
+noise,0.1,4,85.2,% accuracy
+noise,0.1,5,83.6,% accuracy
+noise,0.2,1,78.4,% accuracy
+noise,0.2,2,78.4,% accuracy
+noise,0.2,3,81.6,% accuracy
+noise,0.2,4,76.0,% accuracy
+noise,0.2,5,77.2,% accuracy
+noise,0.4,1,66.0,% accuracy
+noise,0.4,2,67.6,% accuracy
+noise,0.4,3,68.8,% accuracy
+noise,0.4,4,70.8,% accuracy
+noise,0.4,5,68.0,% accuracy
+learn,50,1,86.8,% accuracy
+learn,50,2,87.6,% accuracy
+learn,50,3,88.0,% accuracy
+learn,50,4,93.2,% accuracy
+learn,50,5,91.2,% accuracy
+learn,100,1,92.0,% accuracy
+learn,100,2,90.8,% accuracy
+learn,100,3,88.4,% accuracy
+learn,100,4,92.0,% accuracy
+learn,100,5,92.8,% accuracy
+learn,250,1,90.8,% accuracy
+learn,250,2,88.0,% accuracy
+learn,250,3,86.4,% accuracy
+learn,250,4,90.4,% accuracy
+learn,250,5,90.8,% accuracy
+learn,500,1,89.6,% accuracy
+learn,500,2,93.2,% accuracy
+learn,500,3,88.4,% accuracy
+learn,500,4,93.2,% accuracy
+learn,500,5,89.6,% accuracy
+compare,Хеш-ланцюг (RAM),1,0.61003,мс
+compare,Хеш-ланцюг (RAM),2,0.042383,мс
+compare,Хеш-ланцюг (RAM),3,1.825462,мс
+compare,Хеш-ланцюг (RAM),4,0.131535,мс
+compare,Хеш-ланцюг (RAM),5,0.043293,мс
+compare,SQLite (disk commit),1,0.247976,мс
+compare,SQLite (disk commit),2,0.045637,мс
+compare,SQLite (disk commit),3,0.301154,мс
+compare,SQLite (disk commit),4,0.062802,мс
+compare,SQLite (disk commit),5,0.046339,мс
+delta,logistic − baseline,1,45.2,п.п.
+delta,logistic − baseline,2,42.4,п.п.
+delta,logistic − baseline,3,40.0,п.п.
+delta,logistic − baseline,4,44.0,п.п.
+delta,logistic − baseline,5,32.4,п.п.
